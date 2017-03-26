@@ -1,0 +1,1 @@
+This is the first Java 8 learning platform. In here, I will do different attempts to improve my Java development skills and finally achieve the professional level of Java development.
